@@ -1,0 +1,45 @@
+[
+    {
+        "id": "ART-001",
+        "nom": "Fally Ipupa",
+        "genre": "Afrobeat",
+        "pays": "RDC",
+        "albums": [
+            {
+                "titre": "Power Kosa Leka",
+                "annee": 2013,
+                "streams": 4200000
+            },
+            {
+                "titre": "Tokooos",
+                "annee": 2017,
+                "streams": 6800000
+            },
+            {
+                "titre": "Formule7",
+                "annee": 2026,
+                "streams": 12587165
+            }
+        ]
+    },
+    {
+        "id": "ART-002",
+        "nom": "Burna boy",
+        "genre": "Afrobeat",
+        "pays": "Nigeria",
+        "albums": []
+    },
+    {
+        "id": "ART-003",
+        "nom": "Damso",
+        "genre": "Pop",
+        "pays": "POP",
+        "albums": [
+            {
+                "titre": "Monalisa",
+                "annee": 2025,
+                "streams": 100000000
+            }
+        ]
+    }
+]
